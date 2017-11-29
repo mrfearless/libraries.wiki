@@ -1,0 +1,8 @@
+*.undo
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.bak
+*.bat
+
