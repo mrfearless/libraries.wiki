@@ -2,13 +2,13 @@
 
 ### ListViewARCBoldItem
 
-*Description*: 
+*Description*: Alt Colors for rows in listview and bold specified item
 
 *Parameters*: `lParam`, `dwAltRowColor`, `nBoldItem`, `hBoldFont`, `hNormalFont`
 
 ### ListViewARCBoldItemDlg
 
-*Description*: 
+*Description*: Alt Colors for rows in listview used in a dialog and bold specified item
 
 *Parameters*: `hWin`, `lParam`, `dwAltRowColor`, `nBoldItem`, `hBoldFont`, `hNormalFont`
 
@@ -62,13 +62,13 @@
 
 ### ListViewDisableHighlighting
 
-*Description*: 
+*Description*: Disables row highlighting
 
 *Parameters*: `hListview`, `nItemIndex`
 
 ### ListViewEnableHighlighting
 
-*Description*: 
+*Description*: Enables row highlighting
 
 *Parameters*: `hListview`, `nItemIndex`
 
@@ -104,7 +104,7 @@
 
 ### ListViewGetItemImage
 
-*Description*: 
+*Description*: Gets the icon of the specified index and returns it in eax or -1 if fail
 
 *Parameters*: `hListview`,`nItemIndex`
 
@@ -158,7 +158,7 @@
 
 ### ListViewInsertColumnImage
 
-*Description*: 
+*Description*: Inserts a column into a listview with a specifc column for images to be shown based on linked imagelist index
 
 *Parameters*: `hListview`, `dwFormat`, `dwWidth`, `lpszColumnText`, `nImageListIndex`
 
@@ -236,9 +236,9 @@
 
 ### ListViewShowItemContextMenu
 
-*Description*: 
+*Description*: Show popup/context menu in listview, and optionally selects (`bRequiresSelection`) currently selected and focused item if required for processing.
 
-*Parameters*: `hWin`, `hListview`, `hRightClickMenu`
+*Parameters*: `hWin`, `hListview`, `hRightClickMenu`, `bRequiresSelection`
 
 ### ListViewStyleBorderSelect
 
