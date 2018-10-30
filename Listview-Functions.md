@@ -1,306 +1,306 @@
 # Listview x86 Functions
 
-### ListViewARCBoldItem
+**ListViewARCBoldItem**
 
 *Description*: Alt Colors for rows in listview and bold specified item
 
 *Parameters*: `lParam`, `dwAltRowColor`, `nBoldItem`, `hBoldFont`, `hNormalFont`
 
-### ListViewARCBoldItemDlg
+**ListViewARCBoldItemDlg**
 
 *Description*: Alt Colors for rows in listview used in a dialog and bold specified item
 
 *Parameters*: `hWin`, `lParam`, `dwAltRowColor`, `nBoldItem`, `hBoldFont`, `hNormalFont`
 
-### ListViewAltRowColor
+**ListViewAltRowColor**
 
 *Description*: Sets alternate row color for a listview
 
 *Parameters*: `lParam`, `dwAltRowColor`
 
-### ListViewAltRowColorDlg
+**ListViewAltRowColorDlg**
 
 *Description*: Sets alternate row color for a listview (when listview is in a dialog procedure)
 
 *Parameters*: `hWin`, `lParam`, `dwAltRowColor`
 
-### ListViewCheckboxSet
+**ListViewCheckboxSet**
 
 *Description*: Sets the checkbox mark for a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `dwCheckedState`
 
-### ListViewCheckboxToggle
+**ListViewCheckboxToggle**
 
 *Description*: Toggles the checkbox mark for a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewClearAll
+**ListViewClearAll**
 
 *Description*: Deletes all list items from listview
 
 *Parameters*: `hListview`
 
-### ListViewDeleteAll
+**ListViewDeleteAll**
 
 *Description*: Deletes all list items from listview
 
 *Parameters*: `hListview`
 
-### ListViewDeleteItem
+**ListViewDeleteItem**
 
 *Description*: Delete a specific list item (`nListIndex`) from the listview
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewDeselectAll
+**ListViewDeselectAll**
 
 *Description*: De-selects all list items in listview
 
 *Parameters*: `hListview`
 
-### ListViewDisableHighlighting
+**ListViewDisableHighlighting**
 
 *Description*: Disables row highlighting
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewEnableHighlighting
+**ListViewEnableHighlighting**
 
 *Description*: Enables row highlighting
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewEnsureVisible
+**ListViewEnsureVisible**
 
 *Description*: Brings specified list item into view
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewFindItem
+**ListViewFindItem**
 
 *Description*: Searches a listview for a test string, starting at a specific column through to an end column
 
 *Parameters*: `lpszFindString`, `dwStartCol`, `dwEndCol`, `bShowFoundItem`, `bCaseSensitive`
 
-### ListViewGetColumnCount
+**ListViewGetColumnCount**
 
 *Description*: Returns the total columns in a listview
 
 *Parameters*: ,`hListview`
 
-### ListViewGetFocused
+**ListViewGetFocused**
 
 *Description*: 
 
 *Parameters*: `hListview`
 
-### ListViewGetItemCount
+**ListViewGetItemCount**
 
 *Description*: Returns the total rows in a listview
 
 *Parameters*: `hListview`
 
-### ListViewGetItemImage
+**ListViewGetItemImage**
 
 *Description*: Gets the icon of the specified index and returns it in eax or -1 if fail
 
 *Parameters*: `hListview`,`nItemIndex`
 
-### ListViewGetItemParam
+**ListViewGetItemParam**
 
 *Description*: Returns the `lParam` value of a specified list item
 
 *Parameters*: `hListview`,`nItemIndex`
 
-### ListViewGetItemRect
+**ListViewGetItemRect**
 
 *Description*: Retrieves the bounding rectangle for a specific list item in the listview
 
 *Parameters*: `hListview`, `nItemIndex`, `dwPtrRect`
 
-### ListViewGetItemSelectedState
+**ListViewGetItemSelectedState**
 
 *Description*: Returns the selected state of a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewGetItemState
+**ListViewGetItemState**
 
 *Description*: Returns the state of a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `dwState`
 
-### ListViewGetItemText
+**ListViewGetItemText**
 
 *Description*: Returns the text of a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `nSubItemIndex`, `lpszItemText`, `lpszItemTextSize`
 
-### ListViewGetSelected
+**ListViewGetSelected**
 
 *Description*: Returns the currently selected list item in a listview
 
 *Parameters*: `hListview`
 
-### ListViewGetSubItemClicked
+**ListViewGetSubItemClicked**
 
 *Description*: Determines the sub item that was clicked
 
 *Parameters*: `hListview`, `lpdwItem`, `lpdwSubItem`
 
-### ListViewInsertColumn
+**ListViewInsertColumn**
 
 *Description*: Inserts a column into a listview
 
 *Parameters*: `hListview`, `dwFormat`, `dwWidth`, `lpszColumnText`
 
-### ListViewInsertColumnImage
+**ListViewInsertColumnImage**
 
 *Description*: Inserts a column into a listview with a specifc column for images to be shown based on linked imagelist index
 
 *Parameters*: `hListview`, `dwFormat`, `dwWidth`, `lpszColumnText`, `nImageListIndex`
 
-### ListViewInsertItem
+**ListViewInsertItem**
 
 *Description*: Inserts a list item into the listview
 
 *Parameters*: `hListview`, `nItemIndex`, `lpszItemText`, `nImageListIndex`
 
-### ListViewInsertSubItem
+**ListViewInsertSubItem**
 
 *Description*: Inserts a list **sub item** into a listview. Requires a list item to have inserted first.
 
 *Parameters*: `hListview`, `nItemIndex`, `nSubItemIndex`, `lpszSubItemText`
 
-### ListViewIsRowHighlighted
+**ListViewIsRowHighlighted**
 
 *Description*: Returns `TRUE` if the specified list item is highlighted, otherwise `FALSE`
 
 *Parameters*: ,`hListview`, `nItemIndex`
 
-### ListViewIsRowSelected
+**ListViewIsRowSelected**
 
 *Description*: Returns `TRUE` if the specified list item is selected, otherwise `FALSE`
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewLinkImagelist
+**ListViewLinkImagelist**
 
 *Description*: Links an imagelist control with the listview control
 
 *Parameters*: ,`hListview`, `hImagelist`, `ImagelistType`
 
-### ListViewSelectAll
+**ListViewSelectAll**
 
 *Description*: Selects all list items in listview
 
 *Parameters*: `hListview`
 
-### ListViewSetColumnText
+**ListViewSetColumnText**
 
 *Description*: Sets text for a specified column
 
 *Parameters*: `hListview`, `nColumnIndex`, `lpszColumnText`
 
-### ListViewSetItemImage
+**ListViewSetItemImage**
 
 *Description*: Sets icon image (from an imagelist) for a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `nImageListIndex`
 
-### ListViewSetItemParam
+**ListViewSetItemParam**
 
 *Description*: Sets `lParam` value for a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `ParamValue`
 
-### ListViewSetItemState
+**ListViewSetItemState**
 
 *Description*: Sets the state of a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `dwStateMask`, `dwState`
 
-### ListViewSetItemText
+**ListViewSetItemText**
 
 *Description*: Sets the text of a specified list item
 
 *Parameters*: `hListview`, `nItemIndex`, `nSubItemIndex`, `lpszItemText`
 
-### ListViewSetSelected
+**ListViewSetSelected**
 
 *Description*: Sets the specified list item to selected state
 
 *Parameters*: `hListview`, `nItemIndex`
 
-### ListViewShowItemContextMenu
+**ListViewShowItemContextMenu**
 
 *Description*: Show popup/context menu in listview, and optionally selects (`bRequiresSelection`) currently selected and focused item if required for processing.
 
 *Parameters*: `hWin`, `hListview`, `hRightClickMenu`, `bRequiresSelection`
 
-### ListViewStyleBorderSelect
+**ListViewStyleBorderSelect**
 
 *Description*: Turns on border select style for the listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleCheckboxes
+**ListViewStyleCheckboxes**
 
 *Description*: Turns on checkbox style for the listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleDoubleBuffer
+**ListViewStyleDoubleBuffer**
 
 *Description*: Double buffering for the listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleFullRowSelect
+**ListViewStyleFullRowSelect**
 
 *Description*: Full row select style for the listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleGridlines
+**ListViewStyleGridlines**
 
 *Description*: Gridlines for the listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleHdrDragDrop
+**ListViewStyleHdrDragDrop**
 
 *Description*: Prevents header moving in a listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleNoColumnResize
+**ListViewStyleNoColumnResize**
 
 *Description*: Prevents columns being resized in a listview
 
 *Parameters*: `hListview`
 
-### ListViewStyleSubItemImages
+**ListViewStyleSubItemImages**
 
 *Description*: Allows sub items to have images
 
 *Parameters*: `hListview`
 
-### ListViewStyleToggle
+**ListViewStyleToggle**
 
 *Description*: Toggles a specified style for a listview
 
 *Parameters*: `hListview`, `dwExStyle`
 
-### ListViewSubClassData
+**ListViewSubClassData**
 
 *Description*: Sets subclass data for a listview that is subclassed
 
 *Parameters*: `hListview`, `lpdwLVSubClassData`
 
-### ListViewSubClassProc
+**ListViewSubClassProc**
 
 *Description*: Subclasses a listview
 
