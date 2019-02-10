@@ -6,11 +6,17 @@
 
 *Parameters*: `dwConMsgType`
 
-**ConsoleStdOut**
+**ConsoleStdOut** / **ConsoleText**
 
 *Description*: Output text to console as specified by zero terminated text pointed to by the `lpszConText` parameter.
 
 *Parameters*: `lpszConText`
+
+**ConsoleStdOutColor** / **ConsoleTextColor**
+
+*Description*: Output colored text to console as specified by zero terminated text pointed to by the `lpszConText` parameter.
+
+*Parameters*: `lpszConText`, `Color`
 
 **ConsoleStdIn**
 
@@ -177,3 +183,38 @@
 * `CMDLINE_PARAM_TYPE_FILESPEC` - A file spec, ie: `*.*`, `<filename>.*`, `*.<ext>`
 * `CMDLINE_PARAM_TYPE_FILENAME` - A filename: `<filename.ext>`
 * `CMDLINE_PARAM_TYPE_FOLDER` - A folder: `C:\Windows`, `.\MyFolder`, `..\OtherFolder`
+
+**ConsoleStdOutColor & ConsoleTextColor color values:**
+
+* `FOREGROUND_BLUE`
+* `FOREGROUND_GREEN`
+* `FOREGROUND_RED`
+* `FOREGROUND_INTENSITY`
+* `FOREGROUND_WHITE`
+* `FOREGROUND_YELLOW`
+* `FOREGROUND_GREEN`
+* `FOREGROUND_MAGENTA`
+* `FOREGROUND_BLACK`
+* `FOREGROUND_INTENSE_RED`
+* `FOREGROUND_INTENSE_GREEN`
+* `FOREGROUND_INTENSE_BLUE`
+* `FOREGROUND_INTENSE_WHITE`
+* `FOREGROUND_INTENSE_YELLOW`
+* `FOREGROUND_INTENSE_CYAN`
+* `FOREGROUND_INTENSE_MAGENTA`
+* `BACKGROUND_BLUE`
+* `BACKGROUND_GREEN`
+* `BACKGROUND_RED`
+* `BACKGROUND_INTENSITY`
+* `BACKGROUND_WHITE`
+* `BACKGROUND_YELLOW`
+* `BACKGROUND_CYAN`
+* `BACKGROUND_MAGENTA`
+* `BACKGROUND_BLACK`
+* `BACKGROUND_INTENSE_RED`
+* `BACKGROUND_INTENSE_GREEN`
+* `BACKGROUND_INTENSE_BLUE`
+* `BACKGROUND_INTENSE_WHITE`
+* `BACKGROUND_INTENSE_YELLOW`
+* `BACKGROUND_INTENSE_CYAN`
+* `BACKGROUND_INTENSE_MAGENTA`
