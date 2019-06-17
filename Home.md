@@ -14,3 +14,7 @@ Functions used in the libraries are documentated here:
 
 [Console x64 Functions](Console-x64-Functions)
 
+[RPC x86 Functions](RPC-x86-Functions)
+
+[RPC x64 Functions](RPC-x64-Functions)
+
