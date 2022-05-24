@@ -56,6 +56,15 @@
 
 *Returns*: `rax` contains `TRUE` on success or `FALSE` otherwise.
 
+### RpcSetApiKey
+
+*Description*: Add an api key and value to be included with endpoint calls. `lpszRpcApiKeyName` is a pointer to a string containing the api key name, for example: 'ApiKey' or 'api_key', etc. `lpszRpcApiKeyValue` is a pointer to a string containing the api key value, for example: '7bf567042aea488ba256583eaebf638f'. These are automatically added to all Endpoint url in `RpcEndpointOpen`, for example:
+`/GetInfo?api_key=7bf567042aea488ba256583eaebf638f`
+
+*Parameters*: `hRpc`, `lpszRpcApiKeyName`, `lpszRpcApiKeyValue`
+
+*Returns*: `rax` contains `TRUE` on success or `FALSE` otherwise.
+
 ### RpcSetPathVariable
 
 *Description*: Adds a path variable to the endpoint url.
